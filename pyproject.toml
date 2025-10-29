@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-qdrant"
+name = "iflow-mcp_mcp-server-qdrant"
 version = "0.8.0"
 description = "MCP server for retrieving context from a Qdrant vector database"
 readme = "README.md"
@@ -30,6 +30,9 @@ dev-dependencies = [
 
 [project.scripts]
 mcp-server-qdrant = "mcp_server_qdrant.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_server_qdrant"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
